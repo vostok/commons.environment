@@ -52,7 +52,7 @@ namespace Vostok.Commons.Environment.Tests
         public void Should_detect_Core30_and_newer() => RuntimeDetector.IsDotNetCore30AndNewer.Should().BeTrue();
 #endif
 
-#if NET5_0
+#if NET5_0_OR_GREATER
         [Test]
         public void Should_detect_Core21_and_newer() => RuntimeDetector.IsDotNetCore21AndNewer.Should().BeTrue();
 
